@@ -1,0 +1,6 @@
+{
+  "main": "../dist/cjs/reanimated.js",
+  "module": "../dist/esm/reanimated.js",
+  "react-native": "../dist/esm/reanimated.js",
+  "types": "../dist/cjs/reanimated.d.ts"
+}
